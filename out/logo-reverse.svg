@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" role="img" aria-label="PreCut Window Tint Kits reverse">
+  <title>PreCut Window Tint Kits — reverse</title>
+  <desc>Stacked wordmark on an Ink background. Paper-colored type with signal-orange "Tint" and trailing period.</desc>
+  <style>
+    .paper { fill: #FAFAF7; }
+    .signal { fill: #FF6B35; }
+    .wm { font-family: 'Manrope', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 700; letter-spacing: -4px; }
+  </style>
+  <rect width="600" height="360" rx="24" fill="#0A0B0D"/>
+  <text x="300" y="160" text-anchor="middle" class="wm paper" font-size="110">PreCut Window</text>
+  <text x="300" y="290" text-anchor="middle" class="wm" font-size="110"><tspan class="signal">Tint</tspan><tspan class="paper"> Kits</tspan><tspan class="signal">.</tspan></text>
+</svg>

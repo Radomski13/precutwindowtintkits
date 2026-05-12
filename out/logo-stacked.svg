@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" role="img" aria-label="PreCut Window Tint Kits">
+  <title>PreCut Window Tint Kits</title>
+  <desc>Stacked two-line wordmark. Line 1: PreCut Window. Line 2: Tint (orange) Kits (ink) followed by an orange period.</desc>
+  <style>
+    .ink { fill: #0A0B0D; }
+    .signal { fill: #FF6B35; }
+    .wm { font-family: 'Manrope', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 700; letter-spacing: -4px; }
+  </style>
+  <text x="300" y="160" text-anchor="middle" class="wm ink" font-size="110">PreCut Window</text>
+  <text x="300" y="290" text-anchor="middle" class="wm" font-size="110"><tspan class="signal">Tint</tspan><tspan class="ink"> Kits</tspan><tspan class="signal">.</tspan></text>
+</svg>
